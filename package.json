@@ -29,7 +29,7 @@
     "lodash": "^4.17.13",
     "concurrently": "^4.1.1",
     "ecstatic": "^4.1.2",
-    "eslint": "^5.16.0",
+    "eslint": "^9.32.0",
     "eslint-config-mdcs": "^4.2.3",
     "eslint-plugin-html": "^5.0.3",
     "eslint-utils": ">=1.4.1",
